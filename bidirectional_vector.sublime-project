@@ -1,0 +1,29 @@
+{
+	"folders":
+	[
+		{
+			"path": ".",
+		}
+	],
+	"settings": {
+		"ClangFormat": {
+			"binary": "clang-format-21",
+		    "style": "File",
+		    "format_on_save": true,
+		    "languages": ["C", "C++", "C++11", "C++20"],
+		},
+		"LSP": {
+            "clangd": {
+                "initializationOptions": {
+                    "clangd.compile-commands-dir": "/home/jengyanwong/ws/bidirectional_vector/build",
+                    "clangd.clang-tidy": true,
+                },
+                "Diagnostics": {
+                	"UnusedIncludes": "Strict",
+            	},
+            
+				"enabled": true,
+			},
+        },
+	},
+}
